@@ -77,7 +77,7 @@ The final step turned the analysis into a tool managers can use. Using a similar
 - **Time:** Built the year slicers and monthly forecast on **shipping dates**, so costs are counted when they are incurred, not when they are billed.
 
 **Overview:** Total cost and average delay by site, and cost by mode and region.
-![Overview page](pbi/overview.png)
+![Overview page](pbi/Overview.png)
 
 **Delay Analysis:** Average delay by mode with standard-deviation error bars, and delay histograms for each mode.
 ![Delay Analysis page](pbi/Delay_Analysis.png)
